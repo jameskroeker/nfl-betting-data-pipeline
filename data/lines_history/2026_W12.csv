@@ -90,3 +90,14 @@ snapshot_utc,game_id,wk,kickoff_et,home_team_name,away_team_name,spread,total,ho
 2026-11-27T02:46Z,21689,12,2026-11-29 16:25:00-05:00,San Francisco 49ers,Seattle Seahawks,-3.0,43.5,-152,129
 2026-11-27T02:46Z,21682,12,2026-11-29 20:20:00-05:00,Cleveland Browns,Las Vegas Raiders,-4.5,40.5,-244,201
 2026-11-27T02:46Z,21691,12,2026-11-30 20:15:00-05:00,Tampa Bay Buccaneers,Carolina Panthers,-3.0,43.5,-157,132
+2026-11-28T22:28Z,21681,12,2026-11-29 13:00:00-05:00,Cincinnati Bengals,New Orleans Saints,-9.5,48.5,-548,417
+2026-11-28T22:28Z,21683,12,2026-11-29 13:00:00-05:00,Indianapolis Colts,New York Giants,5.5,41.5,209,-251
+2026-11-28T22:28Z,21684,12,2026-11-29 13:00:00-05:00,Miami Dolphins,New York Jets,5.5,39.5,213,-259
+2026-11-28T22:28Z,21685,12,2026-11-29 13:00:00-05:00,Minnesota Vikings,Atlanta Falcons,-7.0,41.5,-310,252
+2026-11-28T22:28Z,21686,12,2026-11-29 13:00:00-05:00,Houston Texans,Baltimore Ravens,-6.5,47.5,-330,265
+2026-11-28T22:28Z,21687,12,2026-11-29 13:00:00-05:00,Jacksonville Jaguars,Tennessee Titans,-14.0,48.5,-920,620
+2026-11-28T22:28Z,21690,12,2026-11-29 16:05:00-05:00,Los Angeles Chargers,New England Patriots,3.0,35.5,130,-154
+2026-11-28T22:28Z,21688,12,2026-11-29 16:25:00-05:00,Arizona Cardinals,Washington Commanders,6.5,41.5,285,-356
+2026-11-28T22:28Z,21689,12,2026-11-29 16:25:00-05:00,San Francisco 49ers,Seattle Seahawks,1.5,41.5,101,-120
+2026-11-28T22:28Z,21682,12,2026-11-29 20:20:00-05:00,Cleveland Browns,Las Vegas Raiders,-4.5,38.5,-239,197
+2026-11-28T22:28Z,21691,12,2026-11-30 20:15:00-05:00,Tampa Bay Buccaneers,Carolina Panthers,-3.0,43.5,-161,136
