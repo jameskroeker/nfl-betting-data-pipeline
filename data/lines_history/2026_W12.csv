@@ -101,3 +101,5 @@ snapshot_utc,game_id,wk,kickoff_et,home_team_name,away_team_name,spread,total,ho
 2026-11-28T22:28Z,21689,12,2026-11-29 16:25:00-05:00,San Francisco 49ers,Seattle Seahawks,1.5,41.5,101,-120
 2026-11-28T22:28Z,21682,12,2026-11-29 20:20:00-05:00,Cleveland Browns,Las Vegas Raiders,-4.5,38.5,-239,197
 2026-11-28T22:28Z,21691,12,2026-11-30 20:15:00-05:00,Tampa Bay Buccaneers,Carolina Panthers,-3.0,43.5,-161,136
+2026-11-29T22:07Z,21682,12,2026-11-29 20:20:00-05:00,Cleveland Browns,Las Vegas Raiders,-6.0,37.5,-257,212
+2026-11-29T22:07Z,21691,12,2026-11-30 20:15:00-05:00,Tampa Bay Buccaneers,Carolina Panthers,-3.0,43.5,-170,143

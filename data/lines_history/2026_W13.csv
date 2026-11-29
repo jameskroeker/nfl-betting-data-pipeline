@@ -18,3 +18,6 @@ snapshot_utc,game_id,wk,kickoff_et,home_team_name,away_team_name,spread,total,ho
 2026-11-28T22:28Z,21702,13,2026-12-06 16:25:00-05:00,Minnesota Vikings,Carolina Panthers,-5.5,43.5,-248,205
 2026-11-28T22:28Z,21703,13,2026-12-06 16:25:00-05:00,New England Patriots,Buffalo Bills,12.5,44.5,556,-790
 2026-11-28T22:28Z,21705,13,2026-12-07 20:15:00-05:00,Seattle Seahawks,Dallas Cowboys,-6.0,51.5,-272,224
+2026-11-29T22:07Z,21692,13,2026-12-03 20:15:00-05:00,Los Angeles Rams,Kansas City Chiefs,1.5,43.5,101,-119
+2026-11-29T22:07Z,21693,13,2026-12-06 13:00:00-05:00,Atlanta Falcons,Detroit Lions,3.5,50.5,171,-205
+2026-11-29T22:07Z,21694,13,2026-12-06 13:00:00-05:00,Chicago Bears,Jacksonville Jaguars,-3.5,49.5,-201,168
