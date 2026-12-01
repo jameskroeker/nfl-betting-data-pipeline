@@ -10,8 +10,8 @@ game_id,wk,kickoff_et,home_team_name,away_team_name,status,home_total,away_total
 21685,12,2026-11-29 13:00:00-05:00,Minnesota Vikings,Atlanta Falcons,FT,28.0,14.0,,,U.S. Bank Stadium,Minneapolis,-7.0,41.5,-310,252,DraftKings,2026-11-28T22:28Z
 21686,12,2026-11-29 13:00:00-05:00,Houston Texans,Baltimore Ravens,AOT,26.0,23.0,3.0,0.0,Reliant Stadium,Houston,-6.5,47.5,-330,265,DraftKings,2026-11-28T22:28Z
 21687,12,2026-11-29 13:00:00-05:00,Jacksonville Jaguars,Tennessee Titans,FT,37.0,20.0,,,EverBank Stadium,Jacksonville,-14.0,48.5,-920,620,DraftKings,2026-11-28T22:28Z
-21690,12,2026-11-29 16:05:00-05:00,Los Angeles Chargers,New England Patriots,Q2,7.0,14.0,,,SoFi Stadium,Inglewood,3.0,35.5,130,-154,DraftKings,2026-11-28T22:28Z
-21688,12,2026-11-29 16:25:00-05:00,Arizona Cardinals,Washington Commanders,Q2,0.0,0.0,,,State Farm Stadium,Glendale,6.5,41.5,285,-356,DraftKings,2026-11-28T22:28Z
-21689,12,2026-11-29 16:25:00-05:00,San Francisco 49ers,Seattle Seahawks,Q2,3.0,0.0,,,Levi's Stadium,Santa Clara,1.5,41.5,101,-120,DraftKings,2026-11-28T22:28Z
-21682,12,2026-11-29 20:20:00-05:00,Cleveland Browns,Las Vegas Raiders,NS,,,,,Huntington Bank Field,Cleveland,-6.0,37.5,-257,212,DraftKings,2026-11-29T22:07Z
-21691,12,2026-11-30 20:15:00-05:00,Tampa Bay Buccaneers,Carolina Panthers,NS,,,,,Raymond James Stadium,Tampa,-3.0,43.5,-170,143,DraftKings,2026-11-29T22:07Z
+21690,12,2026-11-29 16:05:00-05:00,Los Angeles Chargers,New England Patriots,FT,10.0,35.0,,,SoFi Stadium,Inglewood,3.0,35.5,130,-154,DraftKings,2026-11-28T22:28Z
+21688,12,2026-11-29 16:25:00-05:00,Arizona Cardinals,Washington Commanders,FT,17.0,27.0,,,State Farm Stadium,Glendale,6.5,41.5,285,-356,DraftKings,2026-11-28T22:28Z
+21689,12,2026-11-29 16:25:00-05:00,San Francisco 49ers,Seattle Seahawks,FT,20.0,17.0,,,Levi's Stadium,Santa Clara,1.5,41.5,101,-120,DraftKings,2026-11-28T22:28Z
+21682,12,2026-11-29 20:20:00-05:00,Cleveland Browns,Las Vegas Raiders,FT,13.0,16.0,,,Huntington Bank Field,Cleveland,-6.0,37.5,-257,212,DraftKings,2026-11-29T22:07Z
+21691,12,2026-11-30 20:15:00-05:00,Tampa Bay Buccaneers,Carolina Panthers,FT,20.0,38.0,,,Raymond James Stadium,Tampa,-3.0,43.5,-170,143,DraftKings,2026-11-29T22:07Z
