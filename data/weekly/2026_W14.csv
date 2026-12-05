@@ -1,16 +1,16 @@
 game_id,wk,kickoff_et,home_team_name,away_team_name,status,home_total,away_total,home_ot,away_ot,venue_name,venue_city,closing_spread,game_total,home_moneyline,away_moneyline,bookmaker_name,line_pulled_utc
-21706,14,2026-12-10 20:15:00-05:00,New England Patriots,Minnesota Vikings,NS,,,,,Gillette Stadium,Foxborough,6.0,39.5,232,-284,DraftKings,2026-12-04T10:13Z
-21707,14,2026-12-13 13:00:00-05:00,Cleveland Browns,Atlanta Falcons,NS,,,,,Huntington Bank Field,Cleveland,-1.5,40.5,-115,-103,DraftKings,2026-12-04T10:13Z
-21708,14,2026-12-13 13:00:00-05:00,Detroit Lions,Tennessee Titans,NS,,,,,Ford Field,Detroit,-12.5,55.5,-820,571,DraftKings,2026-12-04T10:13Z
-21709,14,2026-12-13 13:00:00-05:00,Miami Dolphins,Chicago Bears,NS,,,,,Hard Rock Stadium,Miami Gardens,15.5,44.5,770,-1240,DraftKings,2026-12-04T10:13Z
-21710,14,2026-12-13 13:00:00-05:00,New York Jets,Denver Broncos,NS,,,,,MetLife Stadium,East Rutherford,3.5,42.5,148,-176,DraftKings,2026-12-04T10:13Z
-21711,14,2026-12-13 13:00:00-05:00,Philadelphia Eagles,Indianapolis Colts,NS,,,,,Lincoln Financial Field,Philadelphia,-3.5,42.5,-185,155,DraftKings,2026-12-04T10:13Z
-21712,14,2026-12-13 13:00:00-05:00,Washington Commanders,Houston Texans,NS,,,,,Northwest Stadium,Landover,2.5,46.5,116,-138,DraftKings,2026-12-04T10:13Z
-21713,14,2026-12-13 13:00:00-05:00,Carolina Panthers,New Orleans Saints,NS,,,,,Bank of America Stadium,Charlotte,-6.5,44.5,-293,239,DraftKings,2026-12-04T10:13Z
-21714,14,2026-12-13 13:00:00-05:00,Baltimore Ravens,Tampa Bay Buccaneers,NS,,,,,M&T Bank Stadium,Baltimore,-1.5,43.5,-128,109,DraftKings,2026-12-04T10:13Z
-21716,14,2026-12-13 13:00:00-05:00,Cincinnati Bengals,Kansas City Chiefs,NS,,,,,Paycor Stadium,Cincinnati,1.5,48.5,-108,-110,DraftKings,2026-12-04T10:13Z
-21715,14,2026-12-13 16:05:00-05:00,Las Vegas Raiders,Los Angeles Chargers,NS,,,,,Allegiant Stadium,Las Vegas,-3.0,42.5,-167,141,DraftKings,2026-12-04T10:13Z
+21706,14,2026-12-10 20:15:00-05:00,New England Patriots,Minnesota Vikings,NS,,,,,Gillette Stadium,Foxborough,6.0,39.5,222,-271,DraftKings,2026-12-05T22:41Z
+21707,14,2026-12-13 13:00:00-05:00,Cleveland Browns,Atlanta Falcons,NS,,,,,Huntington Bank Field,Cleveland,-1.5,40.5,-116,-102,DraftKings,2026-12-05T22:41Z
+21708,14,2026-12-13 13:00:00-05:00,Detroit Lions,Tennessee Titans,NS,,,,,Ford Field,Detroit,-12.5,55.5,-820,568,DraftKings,2026-12-05T22:41Z
+21709,14,2026-12-13 13:00:00-05:00,Miami Dolphins,Chicago Bears,NS,,,,,Hard Rock Stadium,Miami Gardens,15.5,44.5,790,-1300,DraftKings,2026-12-05T22:41Z
+21710,14,2026-12-13 13:00:00-05:00,New York Jets,Denver Broncos,NS,,,,,MetLife Stadium,East Rutherford,3.5,42.5,148,-176,DraftKings,2026-12-05T22:41Z
+21711,14,2026-12-13 13:00:00-05:00,Philadelphia Eagles,Indianapolis Colts,NS,,,,,Lincoln Financial Field,Philadelphia,-3.5,42.5,-187,157,DraftKings,2026-12-05T22:41Z
+21712,14,2026-12-13 13:00:00-05:00,Washington Commanders,Houston Texans,NS,,,,,Northwest Stadium,Landover,2.5,46.5,116,-137,DraftKings,2026-12-05T22:41Z
+21713,14,2026-12-13 13:00:00-05:00,Carolina Panthers,New Orleans Saints,NS,,,,,Bank of America Stadium,Charlotte,-6.5,44.5,-294,240,DraftKings,2026-12-05T22:41Z
+21714,14,2026-12-13 13:00:00-05:00,Baltimore Ravens,Tampa Bay Buccaneers,NS,,,,,M&T Bank Stadium,Baltimore,-1.5,43.5,-128,109,DraftKings,2026-12-05T22:41Z
+21716,14,2026-12-13 13:00:00-05:00,Cincinnati Bengals,Kansas City Chiefs,NS,,,,,Paycor Stadium,Cincinnati,1.5,48.5,-108,-110,DraftKings,2026-12-05T22:41Z
+21715,14,2026-12-13 16:05:00-05:00,Las Vegas Raiders,Los Angeles Chargers,NS,,,,,Allegiant Stadium,Las Vegas,-3.0,42.5,-166,140,DraftKings,2026-12-05T22:41Z
 21717,14,2026-12-13 16:25:00-05:00,San Francisco 49ers,Los Angeles Rams,NS,,,,,Levi's Stadium,Santa Clara,-3.5,46.5,-179,150,DraftKings,2026-12-02T13:02Z
-21718,14,2026-12-13 16:25:00-05:00,Seattle Seahawks,New York Giants,NS,,,,,Lumen Field,Seattle,-7.0,41.5,-322,260,DraftKings,2026-12-04T10:13Z
-21719,14,2026-12-13 20:20:00-05:00,Green Bay Packers,Buffalo Bills,NS,,,,,Lambeau Field,Green Bay,3.0,46.5,128,-151,DraftKings,2026-12-04T10:13Z
-21720,14,2026-12-14 20:15:00-05:00,Jacksonville Jaguars,Pittsburgh Steelers,NS,,,,,EverBank Stadium,Jacksonville,-7.0,42.5,-321,260,DraftKings,2026-12-04T10:13Z
+21718,14,2026-12-13 16:25:00-05:00,Seattle Seahawks,New York Giants,NS,,,,,Lumen Field,Seattle,-7.0,41.5,-330,266,DraftKings,2026-12-05T22:41Z
+21719,14,2026-12-13 20:20:00-05:00,Green Bay Packers,Buffalo Bills,NS,,,,,Lambeau Field,Green Bay,3.0,46.5,128,-152,DraftKings,2026-12-05T22:41Z
+21720,14,2026-12-14 20:15:00-05:00,Jacksonville Jaguars,Pittsburgh Steelers,NS,,,,,EverBank Stadium,Jacksonville,-7.0,42.5,-309,251,DraftKings,2026-12-05T22:41Z

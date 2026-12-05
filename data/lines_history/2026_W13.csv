@@ -62,3 +62,16 @@ snapshot_utc,game_id,wk,kickoff_et,home_team_name,away_team_name,spread,total,ho
 2026-12-04T10:13Z,21703,13,2026-12-06 16:25:00-05:00,New England Patriots,Buffalo Bills,8.5,44.5,402,-529
 2026-12-04T10:13Z,21704,13,2026-12-06 20:20:00-05:00,Pittsburgh Steelers,Houston Texans,2.5,37.5,116,-135
 2026-12-04T10:13Z,21705,13,2026-12-07 20:15:00-05:00,Seattle Seahawks,Dallas Cowboys,-6.5,51.5,-291,237
+2026-12-05T22:41Z,21693,13,2026-12-06 13:00:00-05:00,Atlanta Falcons,Detroit Lions,6.5,53.5,260,-326
+2026-12-05T22:41Z,21694,13,2026-12-06 13:00:00-05:00,Chicago Bears,Jacksonville Jaguars,-3.0,43.5,-167,141
+2026-12-05T22:41Z,21695,13,2026-12-06 13:00:00-05:00,Cleveland Browns,Cincinnati Bengals,7.0,40.5,263,-326
+2026-12-05T22:41Z,21696,13,2026-12-06 13:00:00-05:00,Tennessee Titans,Washington Commanders,3.5,42.5,167,-200
+2026-12-05T22:41Z,21697,13,2026-12-06 13:00:00-05:00,New Orleans Saints,Green Bay Packers,5.5,43.5,224,-273
+2026-12-05T22:41Z,21698,13,2026-12-06 13:00:00-05:00,New York Giants,San Francisco 49ers,7.0,46.5,278,-347
+2026-12-05T22:41Z,21699,13,2026-12-06 13:00:00-05:00,Tampa Bay Buccaneers,Los Angeles Chargers,-6.0,41.5,-298,243
+2026-12-05T22:41Z,21700,13,2026-12-06 16:05:00-05:00,Denver Broncos,Miami Dolphins,-16.5,36.5,-1520,880
+2026-12-05T22:41Z,21701,13,2026-12-06 16:05:00-05:00,Arizona Cardinals,Philadelphia Eagles,3.5,37.5,161,-193
+2026-12-05T22:41Z,21702,13,2026-12-06 16:25:00-05:00,Minnesota Vikings,Carolina Panthers,-7.0,44.5,-329,266
+2026-12-05T22:41Z,21703,13,2026-12-06 16:25:00-05:00,New England Patriots,Buffalo Bills,8.5,44.5,390,-510
+2026-12-05T22:41Z,21704,13,2026-12-06 20:20:00-05:00,Pittsburgh Steelers,Houston Texans,1.5,36.5,112,-131
+2026-12-05T22:41Z,21705,13,2026-12-07 20:15:00-05:00,Seattle Seahawks,Dallas Cowboys,-7.0,51.5,-329,266
