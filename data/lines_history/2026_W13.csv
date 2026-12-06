@@ -75,3 +75,5 @@ snapshot_utc,game_id,wk,kickoff_et,home_team_name,away_team_name,spread,total,ho
 2026-12-05T22:41Z,21703,13,2026-12-06 16:25:00-05:00,New England Patriots,Buffalo Bills,8.5,44.5,390,-510
 2026-12-05T22:41Z,21704,13,2026-12-06 20:20:00-05:00,Pittsburgh Steelers,Houston Texans,1.5,36.5,112,-131
 2026-12-05T22:41Z,21705,13,2026-12-07 20:15:00-05:00,Seattle Seahawks,Dallas Cowboys,-7.0,51.5,-329,266
+2026-12-06T22:19Z,21704,13,2026-12-06 20:20:00-05:00,Pittsburgh Steelers,Houston Texans,2.5,36.5,111,-131
+2026-12-06T22:19Z,21705,13,2026-12-07 20:15:00-05:00,Seattle Seahawks,Dallas Cowboys,-7.0,51.5,-329,265
