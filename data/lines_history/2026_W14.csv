@@ -92,3 +92,17 @@ snapshot_utc,game_id,wk,kickoff_et,home_team_name,away_team_name,spread,total,ho
 2026-12-11T10:08Z,21718,14,2026-12-13 16:25:00-05:00,Seattle Seahawks,New York Giants,-8.5,39.5,-419,329
 2026-12-11T10:08Z,21719,14,2026-12-13 20:20:00-05:00,Green Bay Packers,Buffalo Bills,2.5,50.5,122,-144
 2026-12-11T10:08Z,21720,14,2026-12-14 20:15:00-05:00,Jacksonville Jaguars,Pittsburgh Steelers,-6.5,38.5,-305,248
+2026-12-13T06:23Z,21707,14,2026-12-13 13:00:00-05:00,Cleveland Browns,Atlanta Falcons,-3.0,36.5,-170,144
+2026-12-13T06:23Z,21708,14,2026-12-13 13:00:00-05:00,Detroit Lions,Tennessee Titans,-9.5,53.5,-577,432
+2026-12-13T06:23Z,21709,14,2026-12-13 13:00:00-05:00,Miami Dolphins,Chicago Bears,16.5,39.5,950,-1760
+2026-12-13T06:23Z,21710,14,2026-12-13 13:00:00-05:00,New York Jets,Denver Broncos,3.0,43.5,134,-159
+2026-12-13T06:23Z,21711,14,2026-12-13 13:00:00-05:00,Philadelphia Eagles,Indianapolis Colts,-3.0,42.5,-150,127
+2026-12-13T06:23Z,21712,14,2026-12-13 13:00:00-05:00,Washington Commanders,Houston Texans,3.0,45.5,131,-155
+2026-12-13T06:23Z,21713,14,2026-12-13 13:00:00-05:00,Carolina Panthers,New Orleans Saints,-5.5,45.5,-257,212
+2026-12-13T06:23Z,21714,14,2026-12-13 13:00:00-05:00,Baltimore Ravens,Tampa Bay Buccaneers,-2.5,43.5,-132,112
+2026-12-13T06:23Z,21716,14,2026-12-13 13:00:00-05:00,Cincinnati Bengals,Kansas City Chiefs,2.5,48.5,121,-143
+2026-12-13T06:23Z,21715,14,2026-12-13 16:05:00-05:00,Las Vegas Raiders,Los Angeles Chargers,-3.0,43.5,-177,149
+2026-12-13T06:23Z,21717,14,2026-12-13 16:25:00-05:00,San Francisco 49ers,Los Angeles Rams,-5.5,46.5,-250,206
+2026-12-13T06:23Z,21718,14,2026-12-13 16:25:00-05:00,Seattle Seahawks,New York Giants,-9.5,39.5,-466,361
+2026-12-13T06:23Z,21719,14,2026-12-13 20:20:00-05:00,Green Bay Packers,Buffalo Bills,2.5,50.5,122,-145
+2026-12-13T06:23Z,21720,14,2026-12-14 20:15:00-05:00,Jacksonville Jaguars,Pittsburgh Steelers,-6.5,37.5,-302,246
