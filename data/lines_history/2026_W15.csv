@@ -47,3 +47,19 @@ snapshot_utc,game_id,wk,kickoff_et,home_team_name,away_team_name,spread,total,ho
 2026-12-13T06:23Z,21734,15,2026-12-20 16:25:00-05:00,Los Angeles Rams,Dallas Cowboys,-6.5,51.5,-260,214
 2026-12-13T06:23Z,21735,15,2026-12-20 20:20:00-05:00,Minnesota Vikings,Detroit Lions,-2.5,45.5,-135,114
 2026-12-13T06:23Z,21736,15,2026-12-21 20:15:00-05:00,Kansas City Chiefs,New England Patriots,-8.5,41.5,-475,367
+2026-12-14T05:33Z,21721,15,2026-12-17 20:15:00-05:00,Los Angeles Chargers,San Francisco 49ers,12.5,47.5,630,-950
+2026-12-14T05:33Z,21722,15,2026-12-19 17:00:00-05:00,Philadelphia Eagles,Seattle Seahawks,10.0,38.5,385,-503
+2026-12-14T05:33Z,21723,15,2026-12-19 20:20:00-05:00,Buffalo Bills,Chicago Bears,-2.5,53.5,-141,119
+2026-12-14T05:33Z,21724,15,2026-12-20 13:00:00-05:00,Green Bay Packers,Miami Dolphins,-14.0,43.5,-1140,730
+2026-12-14T05:33Z,21725,15,2026-12-20 13:00:00-05:00,Tennessee Titans,Indianapolis Colts,-1.5,47.5,-116,-101
+2026-12-14T05:33Z,21726,15,2026-12-20 13:00:00-05:00,New York Giants,Cleveland Browns,-2.5,38.5,-149,126
+2026-12-14T05:33Z,21727,15,2026-12-20 13:00:00-05:00,Pittsburgh Steelers,Baltimore Ravens,-3.0,40.5,-152,129
+2026-12-14T05:33Z,21728,15,2026-12-20 13:00:00-05:00,Tampa Bay Buccaneers,New Orleans Saints,-6.5,44.5,-275,225
+2026-12-14T05:33Z,21729,15,2026-12-20 13:00:00-05:00,Washington Commanders,Atlanta Falcons,-6.0,40.5,-252,208
+2026-12-14T05:33Z,21730,15,2026-12-20 13:00:00-05:00,Carolina Panthers,Cincinnati Bengals,3.5,52.5,162,-193
+2026-12-14T05:33Z,21731,15,2026-12-20 13:00:00-05:00,Houston Texans,Jacksonville Jaguars,2.5,47.5,111,-131
+2026-12-14T05:33Z,21732,15,2026-12-20 16:05:00-05:00,Arizona Cardinals,New York Jets,3.5,45.5,155,-184
+2026-12-14T05:33Z,21733,15,2026-12-20 16:25:00-05:00,Las Vegas Raiders,Denver Broncos,5.5,44.5,204,-247
+2026-12-14T05:33Z,21734,15,2026-12-20 16:25:00-05:00,Los Angeles Rams,Dallas Cowboys,-5.5,51.5,-226,188
+2026-12-14T05:33Z,21735,15,2026-12-20 20:20:00-05:00,Minnesota Vikings,Detroit Lions,-3.5,46.5,-174,146
+2026-12-14T05:33Z,21736,15,2026-12-21 20:15:00-05:00,Kansas City Chiefs,New England Patriots,-10.0,39.5,-660,483
