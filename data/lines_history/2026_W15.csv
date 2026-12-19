@@ -111,3 +111,18 @@ snapshot_utc,game_id,wk,kickoff_et,home_team_name,away_team_name,spread,total,ho
 2026-12-17T23:32Z,21734,15,2026-12-20 16:25:00-05:00,Los Angeles Rams,Dallas Cowboys,-3.5,51.5,-188,158
 2026-12-17T23:32Z,21735,15,2026-12-20 20:20:00-05:00,Minnesota Vikings,Detroit Lions,-4.5,44.5,-215,179
 2026-12-17T23:32Z,21736,15,2026-12-21 20:15:00-05:00,Kansas City Chiefs,New England Patriots,-10.5,37.5,-597,444
+2026-12-19T19:47Z,21722,15,2026-12-19 17:00:00-05:00,Philadelphia Eagles,Seattle Seahawks,11.5,39.5,533,-750
+2026-12-19T19:47Z,21723,15,2026-12-19 20:20:00-05:00,Buffalo Bills,Chicago Bears,-3.0,56.5,-176,148
+2026-12-19T19:47Z,21724,15,2026-12-20 13:00:00-05:00,Green Bay Packers,Miami Dolphins,-13.5,42.5,-870,597
+2026-12-19T19:47Z,21725,15,2026-12-20 13:00:00-05:00,Tennessee Titans,Indianapolis Colts,1.5,47.5,-101,-117
+2026-12-19T19:47Z,21726,15,2026-12-20 13:00:00-05:00,New York Giants,Cleveland Browns,-3.0,41.5,-150,127
+2026-12-19T19:47Z,21727,15,2026-12-20 13:00:00-05:00,Pittsburgh Steelers,Baltimore Ravens,-2.5,39.5,-141,119
+2026-12-19T19:47Z,21728,15,2026-12-20 13:00:00-05:00,Tampa Bay Buccaneers,New Orleans Saints,-6.5,42.5,-301,245
+2026-12-19T19:47Z,21729,15,2026-12-20 13:00:00-05:00,Washington Commanders,Atlanta Falcons,-5.5,41.5,-254,210
+2026-12-19T19:47Z,21730,15,2026-12-20 13:00:00-05:00,Carolina Panthers,Cincinnati Bengals,3.5,55.5,154,-184
+2026-12-19T19:47Z,21731,15,2026-12-20 13:00:00-05:00,Houston Texans,Jacksonville Jaguars,-4.5,40.5,-202,169
+2026-12-19T19:47Z,21732,15,2026-12-20 16:05:00-05:00,Arizona Cardinals,New York Jets,4.5,43.5,196,-236
+2026-12-19T19:47Z,21733,15,2026-12-20 16:25:00-05:00,Las Vegas Raiders,Denver Broncos,7.0,45.5,243,-298
+2026-12-19T19:47Z,21734,15,2026-12-20 16:25:00-05:00,Los Angeles Rams,Dallas Cowboys,-3.5,51.5,-211,176
+2026-12-19T19:47Z,21735,15,2026-12-20 20:20:00-05:00,Minnesota Vikings,Detroit Lions,-4.5,44.5,-205,171
+2026-12-19T19:47Z,21736,15,2026-12-21 20:15:00-05:00,Kansas City Chiefs,New England Patriots,-10.5,37.5,-594,443
