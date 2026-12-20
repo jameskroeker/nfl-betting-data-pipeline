@@ -126,3 +126,8 @@ snapshot_utc,game_id,wk,kickoff_et,home_team_name,away_team_name,spread,total,ho
 2026-12-19T19:47Z,21734,15,2026-12-20 16:25:00-05:00,Los Angeles Rams,Dallas Cowboys,-3.5,51.5,-211,176
 2026-12-19T19:47Z,21735,15,2026-12-20 20:20:00-05:00,Minnesota Vikings,Detroit Lions,-4.5,44.5,-205,171
 2026-12-19T19:47Z,21736,15,2026-12-21 20:15:00-05:00,Kansas City Chiefs,New England Patriots,-10.5,37.5,-594,443
+2026-12-20T19:14Z,21732,15,2026-12-20 16:05:00-05:00,Arizona Cardinals,New York Jets,4.5,43.5,183,-219
+2026-12-20T19:14Z,21733,15,2026-12-20 16:25:00-05:00,Las Vegas Raiders,Denver Broncos,6.5,44.5,240,-294
+2026-12-20T19:14Z,21734,15,2026-12-20 16:25:00-05:00,Los Angeles Rams,Dallas Cowboys,-3.5,51.5,-213,177
+2026-12-20T19:14Z,21735,15,2026-12-20 20:20:00-05:00,Minnesota Vikings,Detroit Lions,-3.5,45.5,-181,152
+2026-12-20T19:14Z,21736,15,2026-12-21 20:15:00-05:00,Kansas City Chiefs,New England Patriots,-10.5,36.5,-620,456
