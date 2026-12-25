@@ -1,0 +1,17 @@
+game_id,wk,kickoff_et,home_team_name,away_team_name,status,home_total,away_total,home_ot,away_ot,venue_name,venue_city,closing_spread,game_total,home_moneyline,away_moneyline,bookmaker_name,line_pulled_utc
+21753,17,2026-12-31 20:15:00-05:00,Cincinnati Bengals,Baltimore Ravens,NS,,,,,Paycor Stadium,Cincinnati,-7.0,50.5,-326,264,DraftKings,2026-12-25T00:05Z
+21754,17,2027-01-02 19:00:00-05:00,New England Patriots,Denver Broncos,NS,,,,,Gillette Stadium,Foxborough,3.5,39.5,145,-173,DraftKings,2026-12-25T00:05Z
+21755,17,2027-01-02 19:00:00-05:00,Los Angeles Chargers,Kansas City Chiefs,NS,,,,,SoFi Stadium,Inglewood,7.5,45.5,344,-440,DraftKings,2026-12-25T00:05Z
+21756,17,2027-01-02 19:00:00-05:00,Tampa Bay Buccaneers,Los Angeles Rams,NS,,,,,Raymond James Stadium,Tampa,4.5,42.5,171,-205,DraftKings,2026-12-25T00:05Z
+21757,17,2027-01-02 19:00:00-05:00,Jacksonville Jaguars,Washington Commanders,NS,,,,,EverBank Stadium,Jacksonville,-7.5,46.5,-437,341,DraftKings,2026-12-25T00:05Z
+21758,17,2027-01-03 13:00:00-05:00,Atlanta Falcons,New Orleans Saints,NS,,,,,Mercedes-Benz Stadium,Atlanta,-1.5,45.5,-118,100,DraftKings,2026-12-25T00:05Z
+21759,17,2027-01-03 13:00:00-05:00,Cleveland Browns,Indianapolis Colts,NS,,,,,Huntington Bank Field,Cleveland,-6.0,40.5,-254,210,DraftKings,2026-12-25T00:05Z
+21760,17,2027-01-03 13:00:00-05:00,Dallas Cowboys,New York Giants,NS,,,,,AT&T Stadium,Arlington,-2.5,52.5,-145,123,DraftKings,2026-12-25T00:05Z
+21761,17,2027-01-03 13:00:00-05:00,Tennessee Titans,Pittsburgh Steelers,NS,,,,,Nissan Stadium,Nashville,2.5,41.5,115,-136,DraftKings,2026-12-25T00:05Z
+21762,17,2027-01-03 13:00:00-05:00,Miami Dolphins,Buffalo Bills,NS,,,,,Hard Rock Stadium,Miami Gardens,15.5,46.5,900,-1580,DraftKings,2026-12-25T00:05Z
+21763,17,2027-01-03 13:00:00-05:00,New York Jets,Minnesota Vikings,NS,,,,,MetLife Stadium,East Rutherford,3.5,42.5,171,-204,DraftKings,2026-12-25T00:05Z
+21764,17,2027-01-03 13:00:00-05:00,Carolina Panthers,Seattle Seahawks,NS,,,,,Bank of America Stadium,Charlotte,3.5,46.5,166,-198,DraftKings,2026-12-25T00:05Z
+21765,17,2027-01-03 16:05:00-05:00,Arizona Cardinals,Las Vegas Raiders,NS,,,,,State Farm Stadium,Glendale,3.0,45.5,138,-163,DraftKings,2026-12-25T00:05Z
+21766,17,2027-01-03 16:25:00-05:00,Chicago Bears,Detroit Lions,NS,,,,,Soldier Field,Chicago,-3.5,52.5,-181,152,DraftKings,2026-12-25T00:05Z
+21767,17,2027-01-03 20:20:00-05:00,San Francisco 49ers,Philadelphia Eagles,NS,,,,,Levi's Stadium,Santa Clara,-16.5,46.5,-1440,850,DraftKings,2026-12-25T00:05Z
+21768,17,2027-01-04 20:15:00-05:00,Green Bay Packers,Houston Texans,NS,,,,,Lambeau Field,Green Bay,-4.5,46.5,-218,182,DraftKings,2026-12-25T00:05Z

@@ -77,3 +77,19 @@ snapshot_utc,game_id,wk,kickoff_et,home_team_name,away_team_name,spread,total,ho
 2026-12-22T20:46Z,21750,16,2026-12-27 16:25:00-05:00,Kansas City Chiefs,San Francisco 49ers,3.0,46.5,151,-181
 2026-12-22T20:46Z,21751,16,2026-12-27 20:20:00-05:00,Dallas Cowboys,Jacksonville Jaguars,3.5,54.5,175,-209
 2026-12-22T20:46Z,21752,16,2026-12-28 20:15:00-05:00,Detroit Lions,New York Giants,-5.5,50.5,-250,207
+2026-12-25T00:05Z,21737,16,2026-12-24 20:15:00-05:00,Philadelphia Eagles,Houston Texans,6.5,35.5,233,-285
+2026-12-25T00:05Z,21738,16,2026-12-25 13:00:00-05:00,Chicago Bears,Green Bay Packers,-3.0,48.5,-173,146
+2026-12-25T00:05Z,21739,16,2026-12-25 16:30:00-05:00,Denver Broncos,Buffalo Bills,3.0,52.5,148,-177
+2026-12-25T00:05Z,21740,16,2026-12-25 20:15:00-05:00,Seattle Seahawks,Los Angeles Rams,-3.5,38.5,-209,174
+2026-12-25T00:05Z,21742,16,2026-12-26 16:30:00-05:00,Indianapolis Colts,Cincinnati Bengals,7.5,53.5,315,-398
+2026-12-25T00:05Z,21743,16,2026-12-26 20:00:00-05:00,Minnesota Vikings,Washington Commanders,-7.0,42.5,-328,265
+2026-12-25T00:05Z,21741,16,2026-12-27 13:00:00-05:00,Atlanta Falcons,Tampa Bay Buccaneers,3.0,42.5,129,-152
+2026-12-25T00:05Z,21744,16,2026-12-27 13:00:00-05:00,Pittsburgh Steelers,Carolina Panthers,3.0,42.5,126,-149
+2026-12-25T00:05Z,21745,16,2026-12-27 13:00:00-05:00,Miami Dolphins,Los Angeles Chargers,4.5,42.5,175,-209
+2026-12-25T00:05Z,21746,16,2026-12-27 13:00:00-05:00,New Orleans Saints,Arizona Cardinals,-6.5,44.5,-285,233
+2026-12-25T00:05Z,21747,16,2026-12-27 13:00:00-05:00,New York Jets,New England Patriots,-3.0,41.5,-149,126
+2026-12-25T00:05Z,21748,16,2026-12-27 13:00:00-05:00,Baltimore Ravens,Cleveland Browns,-3.0,41.5,-160,135
+2026-12-25T00:05Z,21749,16,2026-12-27 16:05:00-05:00,Las Vegas Raiders,Tennessee Titans,-3.0,51.5,-154,130
+2026-12-25T00:05Z,21750,16,2026-12-27 16:25:00-05:00,Kansas City Chiefs,San Francisco 49ers,3.0,47.5,149,-178
+2026-12-25T00:05Z,21751,16,2026-12-27 20:20:00-05:00,Dallas Cowboys,Jacksonville Jaguars,3.5,54.5,171,-204
+2026-12-25T00:05Z,21752,16,2026-12-28 20:15:00-05:00,Detroit Lions,New York Giants,-6.0,50.5,-273,224
