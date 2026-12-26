@@ -93,3 +93,15 @@ snapshot_utc,game_id,wk,kickoff_et,home_team_name,away_team_name,spread,total,ho
 2026-12-25T00:05Z,21750,16,2026-12-27 16:25:00-05:00,Kansas City Chiefs,San Francisco 49ers,3.0,47.5,149,-178
 2026-12-25T00:05Z,21751,16,2026-12-27 20:20:00-05:00,Dallas Cowboys,Jacksonville Jaguars,3.5,54.5,171,-204
 2026-12-25T00:05Z,21752,16,2026-12-28 20:15:00-05:00,Detroit Lions,New York Giants,-6.0,50.5,-273,224
+2026-12-26T20:05Z,21742,16,2026-12-26 16:30:00-05:00,Indianapolis Colts,Cincinnati Bengals,9.5,53.5,356,-459
+2026-12-26T20:05Z,21743,16,2026-12-26 20:00:00-05:00,Minnesota Vikings,Washington Commanders,-7.0,41.5,-326,264
+2026-12-26T20:05Z,21741,16,2026-12-27 13:00:00-05:00,Atlanta Falcons,Tampa Bay Buccaneers,3.0,41.5,145,-172
+2026-12-26T20:05Z,21744,16,2026-12-27 13:00:00-05:00,Pittsburgh Steelers,Carolina Panthers,3.0,42.5,129,-153
+2026-12-26T20:05Z,21745,16,2026-12-27 13:00:00-05:00,Miami Dolphins,Los Angeles Chargers,4.5,42.5,173,-208
+2026-12-26T20:05Z,21746,16,2026-12-27 13:00:00-05:00,New Orleans Saints,Arizona Cardinals,-6.5,45.5,-287,234
+2026-12-26T20:05Z,21747,16,2026-12-27 13:00:00-05:00,New York Jets,New England Patriots,-2.5,40.5,-138,117
+2026-12-26T20:05Z,21748,16,2026-12-27 13:00:00-05:00,Baltimore Ravens,Cleveland Browns,-3.0,41.5,-157,132
+2026-12-26T20:05Z,21749,16,2026-12-27 16:05:00-05:00,Las Vegas Raiders,Tennessee Titans,-3.0,51.5,-156,132
+2026-12-26T20:05Z,21750,16,2026-12-27 16:25:00-05:00,Kansas City Chiefs,San Francisco 49ers,2.5,46.5,130,-154
+2026-12-26T20:05Z,21751,16,2026-12-27 20:20:00-05:00,Dallas Cowboys,Jacksonville Jaguars,3.5,55.5,176,-211
+2026-12-26T20:05Z,21752,16,2026-12-28 20:15:00-05:00,Detroit Lions,New York Giants,-6.0,50.5,-272,223
