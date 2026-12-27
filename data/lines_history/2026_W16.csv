@@ -105,3 +105,7 @@ snapshot_utc,game_id,wk,kickoff_et,home_team_name,away_team_name,spread,total,ho
 2026-12-26T20:05Z,21750,16,2026-12-27 16:25:00-05:00,Kansas City Chiefs,San Francisco 49ers,2.5,46.5,130,-154
 2026-12-26T20:05Z,21751,16,2026-12-27 20:20:00-05:00,Dallas Cowboys,Jacksonville Jaguars,3.5,55.5,176,-211
 2026-12-26T20:05Z,21752,16,2026-12-28 20:15:00-05:00,Detroit Lions,New York Giants,-6.0,50.5,-272,223
+2026-12-27T19:36Z,21749,16,2026-12-27 16:05:00-05:00,Las Vegas Raiders,Tennessee Titans,-3.0,52.5,-158,133
+2026-12-27T19:36Z,21750,16,2026-12-27 16:25:00-05:00,Kansas City Chiefs,San Francisco 49ers,2.5,47.5,121,-143
+2026-12-27T19:36Z,21751,16,2026-12-27 20:20:00-05:00,Dallas Cowboys,Jacksonville Jaguars,3.0,56.5,151,-180
+2026-12-27T19:36Z,21752,16,2026-12-28 20:15:00-05:00,Detroit Lions,New York Giants,-6.0,50.5,-289,236
