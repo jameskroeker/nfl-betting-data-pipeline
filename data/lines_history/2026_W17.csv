@@ -45,3 +45,19 @@ snapshot_utc,game_id,wk,kickoff_et,home_team_name,away_team_name,spread,total,ho
 2026-12-29T03:37Z,21767,17,2027-01-03 16:25:00-05:00,San Francisco 49ers,Philadelphia Eagles,-17.5,41.5,-1580,900
 2026-12-29T03:37Z,21754,17,2027-01-03 20:20:00-05:00,New England Patriots,Denver Broncos,3.0,38.5,130,-154
 2026-12-29T03:37Z,21768,17,2027-01-04 20:15:00-05:00,Green Bay Packers,Houston Texans,-3.5,43.5,-179,150
+2026-12-29T21:47Z,21753,17,2026-12-31 20:15:00-05:00,Cincinnati Bengals,Baltimore Ravens,-10.5,51.5,-570,427
+2026-12-29T21:47Z,21757,17,2027-01-02 16:30:00-05:00,Jacksonville Jaguars,Washington Commanders,-6.5,45.5,-292,238
+2026-12-29T21:47Z,21755,17,2027-01-02 20:00:00-05:00,Los Angeles Chargers,Kansas City Chiefs,7.5,43.5,309,-390
+2026-12-29T21:47Z,21756,17,2027-01-03 13:00:00-05:00,Tampa Bay Buccaneers,Los Angeles Rams,3.5,40.5,160,-191
+2026-12-29T21:47Z,21758,17,2027-01-03 13:00:00-05:00,Atlanta Falcons,New Orleans Saints,3.0,44.5,133,-157
+2026-12-29T21:47Z,21759,17,2027-01-03 13:00:00-05:00,Cleveland Browns,Indianapolis Colts,-4.5,40.5,-236,196
+2026-12-29T21:47Z,21760,17,2027-01-03 13:00:00-05:00,Dallas Cowboys,New York Giants,-3.5,53.5,-185,156
+2026-12-29T21:47Z,21761,17,2027-01-03 13:00:00-05:00,Tennessee Titans,Pittsburgh Steelers,1.5,37.5,104,-123
+2026-12-29T21:47Z,21762,17,2027-01-03 13:00:00-05:00,Miami Dolphins,Buffalo Bills,16.5,43.5,910,-1620
+2026-12-29T21:47Z,21763,17,2027-01-03 13:00:00-05:00,New York Jets,Minnesota Vikings,4.5,37.5,172,-206
+2026-12-29T21:47Z,21764,17,2027-01-03 13:00:00-05:00,Carolina Panthers,Seattle Seahawks,3.5,45.5,146,-174
+2026-12-29T21:47Z,21765,17,2027-01-03 16:05:00-05:00,Arizona Cardinals,Las Vegas Raiders,5.5,46.5,230,-281
+2026-12-29T21:47Z,21766,17,2027-01-03 16:25:00-05:00,Chicago Bears,Detroit Lions,-5.5,49.5,-225,187
+2026-12-29T21:47Z,21767,17,2027-01-03 16:25:00-05:00,San Francisco 49ers,Philadelphia Eagles,-16.5,40.5,-1680,930
+2026-12-29T21:47Z,21754,17,2027-01-03 20:20:00-05:00,New England Patriots,Denver Broncos,3.0,38.5,130,-153
+2026-12-29T21:47Z,21768,17,2027-01-04 20:15:00-05:00,Green Bay Packers,Houston Texans,-3.5,41.5,-166,140
